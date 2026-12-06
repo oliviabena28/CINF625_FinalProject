@@ -19,7 +19,7 @@ This repository is handled by a uv virtual environment. Before running any code,
   - uv run python [module].py
 
 
-forecasting.py is my main module for running the models and their evaluation metrics. 
+predicting_movement/forecasting.py is my main module for running the models and their evaluation metrics. 
 
 **Datasets**
 
