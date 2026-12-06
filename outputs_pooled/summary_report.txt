@@ -1,0 +1,32 @@
+Individuals: 326
+Total points: 2,072,010
+Date range: 2013-06-24 06:39:34.998000+00:00 -> 2023-12-31 20:00:53+00:00
+
+Birds per study:
+0
+rheinland-pfalz    108
+sw_germany          92
+bavaria             67
+vorarlberg          26
+oberschwaben        18
+kosova               8
+sicily               7
+
+Points per study:
+0
+rheinland-pfalz    706085
+sw_germany         599040
+bavaria            337676
+oberschwaben       200952
+vorarlberg         192659
+kosova              26910
+sicily               8688
+
+Season label counts:
+season
+breeding           1007502
+winter              529411
+migration_south     401358
+migration_north     133739
+
+NOTE: usable fidelity transitions come from wintering_sites.py, not from counting cycle-years here.

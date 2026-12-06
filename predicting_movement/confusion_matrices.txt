@@ -1,0 +1,36 @@
+
+=== tabicl | no_speed | all (pooled out-of-fold) ===
+                     pred Stationary  pred Local Movement  pred Migration
+true Stationary               490035               112787           42468
+true Local Movement            56235                33795           20029
+true Migration                  4376                 4597           32607
+
+=== tabicl | no_speed | day (pooled out-of-fold) ===
+                     pred Stationary  pred Local Movement  pred Migration
+true Stationary               490035               112787           42468
+true Local Movement            56235                33795           20029
+true Migration                  4376                 4597           32607
+
+=== lightgbm | no_speed | all (pooled out-of-fold) ===
+                     pred Stationary  pred Local Movement  pred Migration
+true Stationary               466002               129639           49649
+true Local Movement            50951                37495           21613
+true Migration                  4024                 4683           32873
+
+=== lightgbm | no_speed | day (pooled out-of-fold) ===
+                     pred Stationary  pred Local Movement  pred Migration
+true Stationary               466002               129639           49649
+true Local Movement            50951                37495           21613
+true Migration                  4024                 4683           32873
+
+=== catboost | no_speed | all (pooled out-of-fold) ===
+                     pred Stationary  pred Local Movement  pred Migration
+true Stationary               449166               148544           47580
+true Local Movement            47712                40901           21446
+true Migration                  3470                 5053           33057
+
+=== catboost | no_speed | day (pooled out-of-fold) ===
+                     pred Stationary  pred Local Movement  pred Migration
+true Stationary               449166               148544           47580
+true Local Movement            47712                40901           21446
+true Migration                  3470                 5053           33057
